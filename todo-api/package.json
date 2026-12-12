@@ -1,0 +1,28 @@
+{
+  "name": "todo-api",
+  "version": "1.0.0",
+  "description": "Collaborative To-Do List REST API (Express, Mongoose, MongoDB)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test",
+    "show-db": "node scripts/showTasks.js"
+  },
+  "keywords": [
+    "rest",
+    "api",
+    "todo"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "~9.12.3"
+  },
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20.19"
+  }
+}
